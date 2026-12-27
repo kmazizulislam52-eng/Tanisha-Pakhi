@@ -1,0 +1,6 @@
+{
+  "name": "Tanisha",
+  "description": "Personal Bangladeshi Bengali voice AI assistant for KM Azizul Islam (Aziz Sir) with Gemini Live real-time voice, neural female Bangla TTS, speech-to-text, wake word, tasks, reminders, and notes.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
